@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Index</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .custom-sidebar {
+            width: 150px;
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 20px;
+            height: 95vh;
+        }
+        .custom-nav-link {
+            display: flex;
+            align-items: center;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        .custom-nav-link:hover {
+            background-color: #333;
+            color: white;
+        }
+        .custom-nav-link.active {
+            background-color: #0d6efd;
+        }
+        .custom-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .custom-dropdown-menu {
+            display: none;
+            position: absolute;
+            bottom: 100%;
+            left: 0;
+            background: white;
+            min-width: 150px;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            margin-bottom: 5px;
+        }
+        .custom-dropdown-item {
+            display: block;
+            width: 100%;
+            padding: 10px 15px;
+            background: white;
+            border: none;
+            text-align: left;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+        }
+        .products-container {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 900px;
+            gap: 20px;
+        }
+        .product-card {
+            width: 250px;
+            height: 250px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .product-title {
+            font-size: 20px;
+            margin-bottom: 40px;
+            padding: 15px 30px;
+            color: black;
+            border: 1px solid lightgrey;
+            background-color: lightgray;
+            white-space: nowrap;
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .product-price {
+            font-size: 25px;
+            color: black;
+            margin: 0;
+        }
+        .product-button {
+            padding: 10px 40px;
+            margin-top: 20px;
+            background-color: white;
+            color: blue;
+            border: 1px solid blue;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .product-button:hover {
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+<body class="d-flex min-vh-100 m-0 p-0">
+    <!-- Sidebar -->
+    <div class="custom-sidebar text-center">
+        <h3 class="text-start">
+            <img src="https://getbootstrap.com/docs/5.0/assets/brand/bootstrap-logo.svg" width="20" height="20"
+                 class="d-inline-block me-2 align-middle">
+            Меню
+        </h3>
+
+        <a href="/index.html"
+           class="custom-nav-link active mt-3">
+            <svg width="16" height="16" fill="currentColor" class="me-2">
+                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5Z"/>
+                <path d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293l6-6Z"/>
+            </svg>
+            Главная
+        </a>
+
+        <a href="/categories.html"
+           class="custom-nav-link">
+            <svg width="16" height="16" fill="currentColor" class="me-2">
+                <path d="M3.5 3a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zM3 9a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5A.5.5 0 0 1 3 9zm0 2a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5A.5.5 0 0 1 3 11z"/>
+                <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2zm1 0v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1z"/>
+            </svg>
+            Категории
+        </a>
+
+        <a href="/orders.html"
+           class="custom-nav-link">
+            <svg width="16" height="16" fill="currentColor" class="me-2">
+                <path d="M0 1a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V1zm4 0v6h8V1H4zm8 8H4v6h8V9zM1 1v2h2V1H1zm2 3H1v2h2V4zM1 7v2h2V7H1zm2 3H1v2h2v-2zm-2 3v2h2v-2H1zM15 1h-2v2h2V1zm-2 3v2h2V4h-2zm2 3h-2v2h2V7zm-2 3v2h2v-2h-2zm2 3h-2v2h2v-2z"/>
+            </svg>
+            Заказы
+        </a>
+
+        <a href="/contacts.html"
+           class="custom-nav-link mb-5">
+            <svg width="16" height="16" fill="currentColor" class="me-2">
+                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.758 2.855L15 11.114v-5.73zm-.034 6.878L9.271 8.82 8 9.583 6.728 8.82l-5.694 3.44A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.739zM1 11.114l4.758-2.876L1 5.383v5.73z"/>
+            </svg>
+            Контакты
+        </a>
+
+        <!-- User Dropdown -->
+        <div class="custom-dropdown">
+            <button onclick="toggleMenu()"
+                    class="btn btn-light border border-primary text-primary fw-bold px-4 py-2 rounded">
+                Пользователь
+            </button>
+            <div id="dropdownMenu" class="custom-dropdown-menu">
+                <button class="custom-dropdown-item"
+                        onclick="alert('Профиль')">Профиль
+                </button>
+                <button class="custom-dropdown-item text-danger"
+                        onclick="alert('Выход')">Выход
+                </button>
+            </div>
+        </div>
+
+        <script>
+            function toggleMenu() {
+                var menu = document.getElementById("dropdownMenu");
+                menu.style.display = menu.style.display === "block" ? "none" : "block";
+            }
+        </script>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex-grow-1 p-5 d-flex flex-column align-items-center text-center">
+        <h1 class="fs-1 fw-bold text-dark mb-3">
+            ГЛАВНАЯ
+        </h1>
+        <p class="fs-6 text-secondary mb-5 lh-base">
+            Вы находитесь на сайте, предназначенном для продажи товаров
+        </p>
+
+        <!-- Products -->
+        <div class="products-container">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <h3 class="product-title">Товар 1</h3>
+                <p class="product-price">$ 100</p>
+                <button class="product-button">Купить</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <h3 class="product-title">Товар 2</h3>
+                <p class="product-price">$ 100</p>
+                <button class="product-button">Купить</button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <h3 class="product-title">Товар 3</h3>
+                <p class="product-price">$ 100</p>
+                <button class="product-button">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
