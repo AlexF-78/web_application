@@ -175,3 +175,8 @@ echo "# Python
 
 # Logs
 *.log" > .gitignore
+sqlite
+env
+__pycache__
+venv
+.idea
